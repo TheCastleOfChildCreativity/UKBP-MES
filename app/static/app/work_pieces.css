@@ -1,0 +1,18 @@
+li {
+    list-style-type: none;
+    padding: 5px;
+    text-align: center;
+}
+
+.work_pieces-list {
+    background-color: hsl(30, 10%, 92%);
+    border-radius: 15px;
+    border: 1px solid black;
+    padding-left: 0;
+}
+.title {
+    text-align: center;
+}
+.work_pieces-list li + li {
+  border-top: 1px solid black;
+}

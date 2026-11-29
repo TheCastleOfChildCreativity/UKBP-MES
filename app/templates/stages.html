@@ -1,0 +1,19 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'app/stages.css' %}">
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="title">Страница со стадиями</h1>
+    <ul class="stages-list">
+        {% for stage in stages %}
+        <li>{{ stage.name }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
