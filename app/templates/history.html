@@ -1,0 +1,19 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'app/history.css' %}">
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="title">Страница с историей операций</h1>
+    <ul class="history-list">
+        {% for history in history_operation %}
+        <li>{{ history.id }},{{ history.stage_id }},{{ history.work_piece_id }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

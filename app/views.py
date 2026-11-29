@@ -11,27 +11,21 @@ def details(request):
 
 
 def history_operation(request):
-    columns_history = History_operation.objects.all()
-    html = ""
-    for column in columns_history:
-        html += f"{column.id} | {column.stage_id} | {column.work_piece_id}<br>"
-    return HttpResponse(html)
+    history_operation = History_operation.objects.all()
+    context = {"history_operation": history_operation}
+    return render(request, "history.html", context=context)
 
 
 def stages(request):
-    columns_stages = Stages.objects.all()
-    html = ""
-    for column in columns_stages:
-        html += f"{column.name}<br>"
-    return HttpResponse(html)
+    stages = Stages.objects.all()
+    context = {"stages": stages}
+    return render(request, "stages.html", context=context)
 
 
 def work_pieces(request):
-    columns_work_pieces = Work_pieces.objects.all()
-    html = ""
-    for column in columns_work_pieces:
-        html += f"{column.id} | {column.status} | {column.current_stage_id} | {column.detail_id}<br>"
-    return HttpResponse(html)
+    work_pieces = Work_pieces.objects.all()
+    context = {"work_pieces": work_pieces}
+    return render(request, "work_pieces.html", context=context)
 
 
 def index(request):

@@ -1,12 +1,18 @@
 li {
     list-style-type: none;
-    margin-top: 5px;
-    margin-bottom: 5px;
-    padding: 4px;
-    border: 1px solid black;
+    padding: 5px;
     text-align: center;
 }
 
 .details-list {
     background-color: hsl(30, 10%, 92%);
+    border-radius: 15px;
+    border: 1px solid black;
+    padding-left: 0;
+}
+.title {
+    text-align: center;
+}
+.details-list li + li {
+  border-top: 1px solid black;
 }
