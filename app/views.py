@@ -29,4 +29,4 @@ def work_pieces(request):
 
 
 def index(request):
-    return HttpResponse("index")
+    return render(request, 'index.html')
