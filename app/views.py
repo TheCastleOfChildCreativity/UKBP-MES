@@ -1,7 +1,9 @@
 from django.http import HttpResponse
-from django.shortcuts import render
+from django.shortcuts import render, redirect
 
 from app.models import Details, History_operation, Stages, Work_pieces
+
+from .forms import DetailsForm
 
 
 def details(request):
@@ -30,3 +32,19 @@ def work_pieces(request):
 
 def index(request):
     return HttpResponse("index")
+
+
+def add_details(request):
+    error = ""
+    if request.method == "POST":
+        form = DetailsForm(request.POST)
+        if form.is_valid():
+            form.save()
+            return redirect("/details/")
+        else:
+            error = "Форма некорректна"
+    stages = Stages.objects.all()
+    form = DetailsForm()
+    context = {"stages": stages, "form": form, "error": error}
+
+    return render(request, "add_details.html", context=context)

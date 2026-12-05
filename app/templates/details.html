@@ -1,5 +1,4 @@
 {% load static %}
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -9,10 +8,16 @@
     <title>Document</title>
 </head>
 <body>
-    <h1 class="title">Страница с деталями</h1>
+    <div class="header-row">
+        <h1 class="title">Страница с деталями</h1>
+        <a href="http://127.0.0.1:8000/add/details/" class="button">Добавить деталь</a>
+    </div>
+
     <ul class="details-list">
         {% for detail in details %}
-        <li>{{ detail.name }}</li>
+            <li>{{ detail.name }}</li>
+        {% empty %}
+            <li>Пока нет деталей</li>
         {% endfor %}
     </ul>
 </body>
