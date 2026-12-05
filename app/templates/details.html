@@ -1,19 +1,31 @@
 {% load static %}
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="{% static 'app/details.css' %}">
-    <title>Document</title>
+    <title>UKBP MES — детали</title>
 </head>
 <body>
-    <h1 class="title">Страница с деталями</h1>
-    <ul class="details-list">
-        {% for detail in details %}
-        <li>{{ detail.name }}</li>
-        {% endfor %}
-    </ul>
+    <header class="navbar">
+        <a href="/" class="brand">UKBP <span class="mes">MES</span></a>
+        <nav class="nav-links">
+            <a href="/details">Детали</a>
+            <a href="/history">История</a>
+            <a href="/stages">Этапы</a>
+            <a href="/work_pieces">Заготовки</a>
+            <a href="/admin">Admin</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <h1 class="title">Страница с деталями</h1>
+        <ul class="details-list">
+            {% for detail in details %}
+            <li>{{ detail.name }}</li>
+            {% endfor %}
+        </ul>
+    </main>
 </body>
 </html>

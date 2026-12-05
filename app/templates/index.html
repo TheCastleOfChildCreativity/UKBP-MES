@@ -1,21 +1,27 @@
 {% load static %}
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="{% static 'app/index.css' %}">
-    <title>главная</title>
+    <title>UKBP MES — главная</title>
 </head>
 <body>
-        <h1>Ссылки</h1>
-    <ul>
-        <li><a href="/details">Детали</a></li>
-        <li><a href="/history">история</a></li>
-        <li><a href="/stages">этапы</a></li>
-        <li><a href="/work_pieces">заготовки</a></li>
-        <li><a href="/admin">admin</a></li>
-    </ul>
+    <header class="navbar">
+        <a href="/" class="brand">UKBP <span class="mes">MES</span></a>
+        <nav class="nav-links">
+            <a href="/details">Детали</a>
+            <a href="/history">История</a>
+            <a href="/stages">Этапы</a>
+            <a href="/work_pieces">Заготовки</a>
+            <a href="/admin">Admin</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <h1>главная</h1>
+    </main>
 </body>
 </html>
