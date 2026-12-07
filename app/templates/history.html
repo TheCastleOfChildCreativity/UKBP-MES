@@ -9,10 +9,13 @@
     <title>Document</title>
 </head>
 <body>
-    <h1 class="title">Страница с историей операций</h1>
+    <div class="header-row">
+        <h1 class="title">Страница с историей операций</h1>
+        <a href="http://127.0.0.1:8000/add/history/" class="button">Добавить историю</a>
+    </div>
     <ul class="history-list">
         {% for history in history_operation %}
-        <li>{{ history.id }},{{ history.stage_id }},{{ history.work_piece_id }}</li>
+        <li>{{ history.stage_id }},{{ history.work_piece_id }}</li>
         {% endfor %}
     </ul>
 </body>

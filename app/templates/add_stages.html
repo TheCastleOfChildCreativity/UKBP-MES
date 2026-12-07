@@ -1,0 +1,25 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'app/add.css' %}">
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="title">Форма для добавления стадий</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.name }}<br>
+        <h3 class="title">Добавлено:</h3>
+        {{ form.created_at }}<br>
+        <h3 class="title">Обновлено:</h3>
+        {{ form.updated_at }}<br>
+        <span>{{error}}</span>
+
+        <button type="submit">Добавить стадию</button>
+    </form>
+</body>
+</html>

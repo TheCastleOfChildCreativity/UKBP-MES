@@ -1,0 +1,24 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'app/add.css' %}">
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="title">Форма для добавления историй операций</h1>
+    <form method="post">
+        {% csrf_token %}
+        <h3 class="title">Заготовка</h3>
+        {{ form.work_piece }}<br>
+        <h3 class="title">Стадия</h3>
+        {{ form.stage }}<br>
+        <span>{{error}}</span>
+
+        <button type="submit">Добавить историю</button>
+    </form>
+</body>
+</html>
