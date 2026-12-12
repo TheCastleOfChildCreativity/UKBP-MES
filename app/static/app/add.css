@@ -1,0 +1,23 @@
+.title{
+    text-align: center;
+    margin: 5px;
+}
+input{
+    display: block;
+    margin: 5px auto;
+    width: 300px;
+    text-align: center;
+}
+form {
+    text-align: center;
+}
+button{
+    margin-top: 10px;
+}
+select{
+    margin: 5px;
+    width: 300px;
+}
+select option{
+    text-align: center;
+}

@@ -9,10 +9,15 @@
     <title>Document</title>
 </head>
 <body>
-    <h1 class="title">Страница с заготовками</h1>
+    <div class="header-row">
+        <h1 class="title">Страница с заготовками</h1>
+        <a href="http://127.0.0.1:8000/add/work_pieces/" class="button">Добавить заготовку</a>
+    </div>
     <ul class="work_pieces-list">
         {% for work_piece in work_pieces %}
-        <li>{{ work_piece.id }},{{ work_piece.status }},{{ work_piece.current_stage_id }},{{work_piece.detail_id}}</li>
+        <li>{{ work_piece.status }},{{ work_piece.current_stage_id }},{{work_piece.detail_id}}</li>
+        {% empty %}
+            <li>Пока нет заготовок</li>
         {% endfor %}
     </ul>
 </body>

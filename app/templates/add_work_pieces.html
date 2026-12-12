@@ -1,0 +1,25 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'app/add.css' %}">
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="title">Форма для добавления заготовок</h1>
+    <form method="post">
+        {% csrf_token %}
+        <h3 class="title">Деталь</h3>
+        {{ form.detail }}<br>
+        <h3 class="title">Стадия</h3>
+        {{ form.current_stage }}<br>
+        {{ form.status }}<br>
+        <span>{{error}}</span>
+
+        <button type="submit">Добавить заготовку</button>
+    </form>
+</body>
+</html>

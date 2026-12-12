@@ -3,15 +3,15 @@ from django.db import models
 
 class Stages(models.Model):
     name = models.CharField(max_length=255)
-    created_at = models.DateTimeField()
-    updated_at = models.DateTimeField()
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
 
 
 class Details(models.Model):
     name = models.CharField(max_length=255)
     type = models.TextField()
-    created_at = models.DateTimeField()
-    updated_at = models.DateTimeField()
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
     stages = models.ManyToManyField(Stages)
 
 

@@ -9,10 +9,15 @@
     <title>Document</title>
 </head>
 <body>
-    <h1 class="title">Страница со стадиями</h1>
+    <div class="header-row">
+        <h1 class="title">Страница со стадиями</h1>
+        <a href="http://127.0.0.1:8000/add/stages/" class="button">Добавить стадию</a>
+    </div>
     <ul class="stages-list">
         {% for stage in stages %}
         <li>{{ stage.name }}</li>
+        {% empty %}
+            <li>Пока нет стадий</li>
         {% endfor %}
     </ul>
 </body>
