@@ -16,6 +16,8 @@
     <ul class="stages-list">
         {% for stage in stages %}
         <li>{{ stage.name }}</li>
+        {% empty %}
+            <li>Пока нет стадий</li>
         {% endfor %}
     </ul>
 </body>

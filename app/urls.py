@@ -8,7 +8,6 @@ from app.views import (
     work_pieces,
     add_details,
     add_work_pieces,
-    add_history,
     add_stages,
 )
 
@@ -20,6 +19,5 @@ urlpatterns = [
     path("work_pieces/", work_pieces),
     path("add/details/", add_details),
     path("add/work_pieces/", add_work_pieces),
-    path("add/history/", add_history),
     path("add/stages/", add_stages),
 ]

@@ -16,6 +16,8 @@
     <ul class="work_pieces-list">
         {% for work_piece in work_pieces %}
         <li>{{ work_piece.status }},{{ work_piece.current_stage_id }},{{work_piece.detail_id}}</li>
+        {% empty %}
+            <li>Пока нет заготовок</li>
         {% endfor %}
     </ul>
 </body>

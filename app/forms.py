@@ -1,26 +1,12 @@
-from django import forms
-from django.forms import ModelForm, SplitDateTimeWidget, Textarea, TextInput
+from django.forms import ModelForm, Textarea, TextInput
 
-from .models import Details, Work_pieces, History_operation, Stages
+from app.models import Details, Work_pieces, Stages
 
 
 class DetailsForm(ModelForm):
-    created_at = forms.SplitDateTimeField(
-        widget=SplitDateTimeWidget(
-            date_attrs={"type": "date"},
-            time_attrs={"type": "time"},
-        ),
-    )
-    updated_at = forms.SplitDateTimeField(
-        widget=SplitDateTimeWidget(
-            date_attrs={"type": "date"},
-            time_attrs={"type": "time"},
-        ),
-    )
-
     class Meta:
         model = Details
-        fields = ["name", "type", "created_at", "updated_at", "stages"]
+        fields = ["name", "type", "stages"]
         widgets = {
             "name": TextInput(attrs={"placeholder": "Название детали"}),
             "type": Textarea(attrs={"placeholder": "Тип детали"}),
@@ -36,29 +22,10 @@ class WorkPiecesForm(ModelForm):
         }
 
 
-class HistoryForm(ModelForm):
-    class Meta:
-        model = History_operation
-        fields = ["work_piece", "stage"]
-
-
 class StagesForm(ModelForm):
-    created_at = forms.SplitDateTimeField(
-        widget=SplitDateTimeWidget(
-            date_attrs={"type": "date"},
-            time_attrs={"type": "time"},
-        ),
-    )
-    updated_at = forms.SplitDateTimeField(
-        widget=SplitDateTimeWidget(
-            date_attrs={"type": "date"},
-            time_attrs={"type": "time"},
-        ),
-    )
-
     class Meta:
         model = Stages
-        fields = ["name", "created_at", "updated_at"]
+        fields = ["name"]
         widgets = {
             "name": TextInput(attrs={"placeholder": "Название стадии"}),
         }

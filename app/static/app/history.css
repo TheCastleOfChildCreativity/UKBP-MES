@@ -11,7 +11,7 @@ li {
     padding-left: 0;
 }
 
-.history-list li + li {
+.history-list li+li {
     border-top: 1px solid black;
 }
 
@@ -19,20 +19,3 @@ li {
     text-align: center;
 }
 
-.header-row {
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    align-items: center;
-}
-
-.header-row .title {
-    grid-column: 2;
-    margin: 5px ;
-}
-
-.header-row .button {
-    grid-column: 3;
-    text-align: right;
-    color: black;
-    margin-right: 15px;
-}

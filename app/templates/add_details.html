@@ -14,10 +14,6 @@
         {% csrf_token %}
         {{ form.name }}<br>
         {{ form.type }}<br>
-        <h3 class="title">Добавлено:</h3>
-        {{ form.created_at }}<br>
-        <h3 class="title">Обновлено:</h3>
-        {{ form.updated_at }}<br>
         <h3 class="title">Стадия</h3>
         {{ form.stages }}<br>
         <span>{{error}}</span>

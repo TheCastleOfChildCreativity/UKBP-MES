@@ -13,10 +13,6 @@
     <form method="post">
         {% csrf_token %}
         {{ form.name }}<br>
-        <h3 class="title">Добавлено:</h3>
-        {{ form.created_at }}<br>
-        <h3 class="title">Обновлено:</h3>
-        {{ form.updated_at }}<br>
         <span>{{error}}</span>
 
         <button type="submit">Добавить стадию</button>

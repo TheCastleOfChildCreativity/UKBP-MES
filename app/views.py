@@ -3,7 +3,7 @@ from django.shortcuts import render, redirect
 
 from app.models import Details, History_operation, Stages, Work_pieces
 
-from .forms import DetailsForm, WorkPiecesForm, HistoryForm, StagesForm
+from app.forms import DetailsForm, WorkPiecesForm, StagesForm
 
 
 def details(request):
@@ -66,29 +66,6 @@ def add_work_pieces(request):
     context = {"stages": stages, "details": details, "form": form, "error": error}
 
     return render(request, "add_work_pieces.html", context=context)
-
-
-def add_history(request):
-    error = ""
-    if request.method == "POST":
-        form = HistoryForm(request.POST)
-        if form.is_valid():
-            form.save()
-            return redirect("/history/")
-        else:
-            error = "Форма некорректна"
-    work_pieces = Work_pieces.objects.all()
-    stages = Stages.objects.all()
-
-    form = HistoryForm()
-    context = {
-        "stages": stages,
-        "work_pieces": work_pieces,
-        "form": form,
-        "error": error,
-    }
-
-    return render(request, "add_history.html", context=context)
 
 
 def add_stages(request):
