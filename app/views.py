@@ -31,7 +31,7 @@ def work_pieces(request):
 
 
 def index(request):
-    return HttpResponse("index")
+    return render(request, 'index.html')
 
 
 def add_details(request):
@@ -84,3 +84,4 @@ def add_stages(request):
     }
 
     return render(request, "add_stages.html", context=context)
+
