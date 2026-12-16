@@ -1,21 +1,22 @@
 {% load static %}
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="{% static 'app/index.css' %}">
-    <title>главная</title>
+    <title>Главная</title>
 </head>
 <body>
-        <h1>Ссылки</h1>
-    <ul>
-        <li><a href="/details">Детали</a></li>
-        <li><a href="/history">история</a></li>
-        <li><a href="/stages">этапы</a></li>
-        <li><a href="/work_pieces">заготовки</a></li>
-        <li><a href="/admin">admin</a></li>
-    </ul>
+    <div class="top-bar">
+        <h1 class="logo">UKBP <span class="logo-mes">MES</span></h1>
+        <ul class="nav-list">
+            <li><a href="/details">Детали</a></li>
+            <li><a href="/history">История</a></li>
+            <li><a href="/stages">Этапы</a></li>
+            <li><a href="/work_pieces">Заготовки</a></li>
+            <li><a href="/admin">Admin</a></li>
+        </ul>
+    </div>
 </body>
 </html>
