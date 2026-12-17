@@ -9,7 +9,14 @@
     <title>главная</title>
 </head>
 <body>
-        <h1>Ссылки</h1>
+    <div class="header-row">
+        <h1 class="title">Страница с деталями</h1>
+        <div class="logout">
+            {{ user.username }}
+            <a href="http://127.0.0.1:8000/users/logout/" class="button">Выйти</a>
+        </div>
+
+    </div>
     <ul>
         <li><a href="/details">Детали</a></li>
         <li><a href="/history">история</a></li>
