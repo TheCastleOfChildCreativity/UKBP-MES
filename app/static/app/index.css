@@ -9,7 +9,7 @@ li {
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
 }
-.header-row .logout {
+.logout {
     grid-column: 3;
     display: flex;
     gap: 15px;
@@ -17,7 +17,7 @@ li {
     margin-right: 15px;
 }
 
-.header-row .title {
+.title {
     grid-column: 2;
     margin: 5px ;
 }
